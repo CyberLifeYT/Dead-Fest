@@ -5,12 +5,23 @@
 > **Do not try to join, sign in to, or install the official build.** Unauthorized access will result in an **immediate and permanent IP ban**.  
 > The **source code** is published so it can never be lost again – and so you can [build and host **your own** private copy](#-host-your-own-dead-fest-full-guide) with your own Firebase project.
 
+> [!CAUTION]
+> **📵 THE ANDROID APP MAY BE COMING TO AN END.**
+> Android is tightening the rules around sideloading — soon most apps won't be installable as an APK outside the Play Store. If that lands the way it's expected to, **v2.1.3 may be the last version of DeadFest for Android.**
+>
+> If it comes to that, there are exactly two outcomes, and both are already planned:
+> 1. **DeadFest moves back to the web** — no APK, no installer, no sideloading. You open a link and you're in.
+> 2. **DeadFest ends properly** — support finishes for good, everything is shut down cleanly, and a **complete backup is published so every survivor in the event can see it**. But it will be the end.
+>
+> Nothing is decided yet. Until then v2.1.3 is live and the event keeps running. **Keep your own copy of the APK while you can** — and remember the source is public, so the game can never be lost again.
+
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.2-blueviolet?logo=kotlin)](https://kotlinlang.org)
 [![Jetpack Compose](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?logo=jetpackcompose)](https://developer.android.com/jetpack/compose)
 [![Firebase](https://img.shields.io/badge/Backend-Firebase-FFCA28?logo=firebase)](https://firebase.google.com)
 [![Platform](https://img.shields.io/badge/Platform-Android%207.0%2B-3DDC84?logo=android)](https://developer.android.com)
-[![Version](https://img.shields.io/badge/Version-2.1.1-FF4B4B)](https://github.com/CyberLifeYT/Dead-Fest/releases)
+[![Version](https://img.shields.io/badge/Version-2.1.3-FF4B4B)](https://github.com/CyberLifeYT/Dead-Fest/releases)
 [![APK](https://img.shields.io/badge/APK-4.0%20MB%20(R8)-555)](https://github.com/CyberLifeYT/Dead-Fest/releases)
+[![Sideloading](https://img.shields.io/badge/Sideloading-At%20Risk-FF4B4B)](#-the-future-of-deadfest-on-android)
 
 **DeadFest** is a real‑time multiplayer survival companion built for a small, private community.  
 Record your deaths, survive the casualty tax, spin the Wheel of Fate, scratch for prizes, level up, and see who's online — all synced live for every survivor.
@@ -27,15 +38,43 @@ The original source was lost to a failed hard drive, so DeadFest was **rebuilt f
 - ✅ **The event never stopped** – the current run stays live.
 - ✅ **Updates are back** – new versions arrive in‑app (update prompt / Settings → System Updates).
 - 🪶 **Built for every phone** – small APK, Performance Mode, and live data that disconnects in the background to save battery.
+- 📵 **The Android run may be ending** – Android is moving to block most sideloaded apps, so **v2.1.3 could be the final build**. Two paths are planned: back to the web, or a clean shutdown with a full public backup. Details: [The Future of DeadFest on Android](#-the-future-of-deadfest-on-android).
 
 > 🖥️ **The desktop version has been discontinued.** The Windows client (`Dead-Fest-Desktop-*.exe`) will receive no further updates, and new features (group chat, alerts, achievements, flash sales...) are not coming to it. **The Android app is where Dead-Fest lives and it will keep getting updates.** Existing desktop builds still connect to the same game for now, but they may stop working as the mobile app moves on. Its source stays in [`desktop/`](desktop/) for reference.
 
 ---
 
+## 🔚 The Future of DeadFest on Android
+
+> [!IMPORTANT]
+> **v2.1.3 may be the last Android version of DeadFest.**
+
+Android is closing the door on sideloading. When that happens, the current way DeadFest reaches you — an APK you install yourself — stops being an option for most apps. DeadFest is a private, friends-and-family game; it will never be on the Play Store, so this affects it directly.
+
+**Nothing has changed yet.** v2.1.3 is live, the event is running, and updates are still arriving. But there are only two honest ways this can go, and I'd rather tell you now than surprise you later:
+
+| Path | What happens | What you keep |
+|------|--------------|---------------|
+| **1. Back to the web** 🕸️ | DeadFest is rebuilt as a **browser game** on the same Firebase project. No APK, no installer, no sideloading to be blocked — you open a link and you're in. | **Everything** — coins, deaths, titles, history, the event itself. Same accounts, same survivors. |
+| **2. The end** 🪦 | Support finishes for good. The servers are wound down cleanly and a **complete public backup** — every survivor's coins, deaths, level, titles, stats and history — is published so the whole event can see it. | **The record, and nothing else.** No app, no updates, no event. |
+
+### What this means for you, right now
+
+- 📦 **Keep your APK.** Save `Dead-Fest.R8.apk` (or the full build) somewhere that isn't your phone's download folder. If the app store door closes, that file is the last copy you'll get from me.
+- 🗂️ **The source is safe.** It's public on GitHub and it isn't going anywhere — that was the whole point of publishing it after the hard drive died. Even if the official app ends, *your* copy can't be taken away.
+- 🔔 **You'll hear it here first.** This README, the in-app update prompt and the group chat will all carry the decision the day it's made. No silent shutdowns.
+- ✅ **Today, nothing changes.** Play the event. Record your deaths. Spin the Wheel.
+
+> [!NOTE]
+> **Why publish the backup?** Because a private game dying quietly and taking everyone's stats with it is exactly what happened to the source code in 2.0. If DeadFest ends, it ends with the doors open and the lights on — you'll be able to see everything the event ever was.
+
+---
+
 ## 🔄 What's New
 
-### v2.1.3 – Xbox death evidence *(Latest)*
+### v2.1.3 – Xbox death evidence *(Latest — possibly the final Android build)*
 
+- **📵 Possibly the final Android build** – Android's sideloading changes mean **v2.1.3 may be the last version of the app**. Read [The Future of DeadFest on Android](#-the-future-of-deadfest-on-android) and keep a copy of your APK.
 - **🎮 Xbox Death Detector** – A companion program for the PC next to the Xbox ([`detector/`](detector/README.md)). It watches your console through the Xbox app's Remote Play stream on the PC (or an HDMI capture card), spots death screens in Dying Light 1/2/The Beast, World War Z, Dead Island/Riptide/2 and State of Decay 2, and saves each death's screenshot to `D:\XboxDeathDetector`. Each death is counted once however long the death screen stays up. Evidence stays private until you choose to share it.
 - **📸 More → Deaths Images** – Every survivor can browse the shared death screenshots: filter by game and status, sort, zoom, with clear empty, error and missing-image states.
 - **✅ Admin → Deaths** – Verify, reject, correct, remove, restore or permanently delete evidence, with search, filters, a missing-image check and a full audit history. Verifying adds exactly one death to the player's count, enforced by the security rules.
@@ -148,6 +187,7 @@ The original source was lost to a failed hard drive, so DeadFest was **rebuilt f
 
 ## 📖 Table of Contents
 
+- [The Future of DeadFest on Android](#-the-future-of-deadfest-on-android)
 - [Features](#-features)
   - [🎮 Gameplay & Economy](#-gameplay--economy)
   - [👥 Player & Social Features](#-player--social-features)
@@ -191,7 +231,7 @@ The original source was lost to a failed hard drive, so DeadFest was **rebuilt f
 ### 👥 Player & Social Features
 
 - **Survivor Identity** – A handle you change yourself in Settings → General → Identity (unique across the app, updates everywhere in real time), plus avatar, badge colour, avatar frame and earnable **Titles**.
-<- **App Themes** – Choose from Default, Halloween, Christmas, Toxic Storm and Blood Moon in Settings → General → Themes. Each previews with real colours before you pick, and the change applies instantly everywhere. Themes restyle surfaces and the brand colour while keeping semantic accents (amber = currency, green = success) consistent.
+- **App Themes** – Choose from Default, Halloween, Christmas, Toxic Storm and Blood Moon in Settings → General → Themes. Each previews with real colours before you pick, and the change applies instantly everywhere. Themes restyle surfaces and the brand colour while keeping semantic accents (amber = currency, green = success) consistent.
 - **Desktop Client (Windows)** – *Discontinued.* The last build is Desktop 2.1.0; no further updates. Source kept in [`desktop/`](desktop/).
 - **Levels, XP & Prestige** – A long‑term progression track with cosmetic rewards and a permanent prestige badge.
 - **Live Presence** – See who's in the app right now and when others were last seen.
@@ -250,6 +290,7 @@ The original source was lost to a failed hard drive, so DeadFest was **rebuilt f
 | Testing              | JUnit (economy, presence, handles, themes) + Firestore rules tests (emulator) |
 | Security             | Firestore security rules, enforced by the database, not the app |
 | Build System         | Gradle (Kotlin DSL), R8                      |
+| Distribution         | **Sideloaded APK — at risk from Android's sideloading changes** |
 
 ---
 
@@ -270,6 +311,9 @@ Want to run Dead-Fest for **your own** group? The app has **no server of its own
 | An Android phone (Android 7.0+) or the Android Studio emulator | Testing | – |
 | [Git](https://git-scm.com/downloads) *(optional)* | Cloning and keeping your copy updated | Free |
 
+> [!WARNING]
+> **Sideloading is on borrowed time.** If Android blocks installing APKs from outside the Play Store, distributing your own build means either going through Play Store review or running DeadFest on the web instead. **Clone the repo and keep the source now** — that's exactly why it's public.
+
 ### 2. Download the Source
 
 **Option A: Git (recommended)**
@@ -278,7 +322,25 @@ git clone https://github.com/CyberLifeYT/Dead-Fest.git
 cd Dead-Fest
 ```
 
-### 3. Firestore Security Rules
+**Option B: ZIP**
+On the repo page, **Code → Download ZIP**, then extract it. You won't get update history this way, so Git is preferred.
+
+### 3. Create Your Firebase Project
+
+1. Go to the [Firebase console](https://console.firebase.google.com/) and **Add project**.
+2. Give it a name (e.g. `dead-fest-mine`) and finish the wizard — Google Analytics is optional.
+3. In the project, open **Build → Firestore Database → Create database**. Pick a location near you and start in **production mode**.
+4. Open **Build → Authentication → Get started → Sign-in method** and enable **Email/Password**.
+5. *(Optional, for push notifications)* **Build → Cloud Messaging** is enabled automatically with the project.
+
+### 4. Get google-services.json
+
+1. In the Firebase console, open **Project settings → Your apps → Add app → Android**.
+2. Use the application ID from the repo's `app/build.gradle.kts` (`applicationId`).
+3. Download **`google-services.json`** and place it in the **`app/`** folder of the project (next to `build.gradle.kts`).
+4. This file is what connects the build to *your* Firebase project. Never commit your own copy to a public fork.
+
+### 5. Firestore Security Rules
 
 The admin actions are enforced by Firestore itself, not by the app — only an admin can publish
 firmware, repoint the update URL, edit the shop or approve game requests. Deploy the rules that
@@ -296,3 +358,104 @@ asking for them.
 The project is already selected in `.firebaserc`, so no project id is needed. See
 [docs/ADMIN.md](docs/ADMIN.md) for what the rules protect, and for how to test a change to them
 before deploying it.
+
+### 6. Build & Run
+
+1. Open the project folder in **Android Studio** and let Gradle sync.
+2. Plug in your phone (USB debugging on) or start an emulator.
+3. Press **Run ▶** — or from the terminal:
+   ```bash
+   ./gradlew assembleDebug
+   ./gradlew installDebug
+   ```
+4. For the small, shippable build:
+   ```bash
+   ./gradlew assembleRelease
+   ```
+   The APK lands in `app/build/outputs/apk/release/`.
+
+### 7. Make Yourself Admin & Set Up the Game
+
+1. Register an account in the app (it creates your player document).
+2. In the Firebase console, open **Firestore → players → your document** and set `admin` to `true`.
+3. Restart the app — the **Admin** tab appears.
+4. From the admin console, set up the **global** document: economy values, sectors, shop prices, wheel and scratch pools, and the system switches.
+5. Optionally use **Admin → Event** to name the season, schedule the next Dead-Fest and queue its games.
+
+### 8. Sign & Distribute (Deploy)
+
+A release build must be signed or Android will refuse to install it, and **every future update must use the same key** — a different key forces everyone to uninstall first.
+
+1. Create a keystore:
+   ```bash
+   keytool -genkeypair -v -keystore deadfest.jks -alias deadfest -keyalg RSA -keysize 2048 -validity 10000
+   ```
+2. Point the build at it in `local.properties` (never commit this file):
+   ```properties
+   RELEASE_STORE_FILE=../deadfest.jks
+   RELEASE_STORE_PASSWORD=yourpassword
+   RELEASE_KEY_ALIAS=deadfest
+   RELEASE_KEY_PASSWORD=yourpassword
+   ```
+3. Run `./gradlew assembleRelease`.
+4. Share the APK with your group (Drive, Discord, a private link — your call). **Back up the keystore**: lose it and you can never update an installed copy again.
+
+See [docs/SIGNING.md](docs/SIGNING.md) for the full signing setup and the CI fingerprint check.
+
+### 9. Publishing Updates (OTA)
+
+DeadFest updates itself from a link stored in the **global** Firestore document.
+
+1. Upload the new APK somewhere with a direct download link.
+2. In **Admin → Global → Firmware**, set the update URL (and version / forced flag).
+3. Survivors see the update prompt in-app, or check **Settings → System Updates**.
+4. Because the app is sideloaded, Android will ask permission to install the update — that's normal.
+
+> [!WARNING]
+> **OTA updates depend on sideloading too.** If Android blocks installing unknown apps, this whole delivery path stops working — the same problem described in [The Future of DeadFest on Android](#-the-future-of-deadfest-on-android). Publishing to the Play Store or moving to the web are the two ways around it.
+
+### 10. Editing the App
+
+- **Text & translations** — everything lives in `app/src/main/res/values/strings.xml`. See [docs/TRANSLATING.md](docs/TRANSLATING.md).
+- **Colours & themes** — the theme system is in the UI layer; add a theme by extending the existing set (each theme previews with real colours).
+- **Economy formulas** — pure domain rules, covered by unit tests. Change them and run `./gradlew test`.
+- **Security rules** — edit [`firestore.rules`](firestore.rules) and test against the emulator before deploying.
+- **Rebranding** — app name, `applicationId`, launcher icon and the skull brand mark are all in `app/src/main/res`.
+
+### 11. Costs & Limits
+
+DeadFest is built to run on the **Firebase Spark (free) plan**:
+
+| Service | Free tier | Reality for a small group |
+|---------|-----------|---------------------------|
+| Firestore reads/writes | 50k reads, 20k writes per day | Fine for friends & family |
+| Firestore storage | 1 GiB | Images are compressed; still fine for a small group |
+| Authentication | Unlimited email/password | Plenty |
+| Cloud Messaging | Free | Plenty |
+| Hosting | Not used | – |
+
+The economy is **client-trusted** on the Spark plan (see the v2.0.9 notes). Moving it into Cloud Functions is the real fix and needs the **Blaze** plan.
+
+### 12. Troubleshooting
+
+| Problem | Fix |
+|---------|-----|
+| `google-services.json` missing / build fails | Download it for **your** app ID and put it in `app/` |
+| "Permission denied" on every write | Rules not deployed — run `firebase deploy --only firestore:rules` |
+| Filtered Deaths Images view asks for indexes | Deploy indexes: `firebase deploy --only firestore:indexes` |
+| App installs but can't sign in | Email/Password provider not enabled in Firebase Auth |
+| Update prompt won't install | Signature mismatch — build with the same keystore as the installed copy |
+| No push notifications | Battery optimisation is killing the app; check **Settings → System → Background Activity** |
+| Admin tab missing | `admin` isn't `true` on your player document, or the app hasn't been restarted |
+
+---
+
+## 🤝 Contributing
+
+The official server is private and closed to new members, but the source is public. Fork it, fix something, and open a pull request — bug reports and improvements are welcome. Please don't open issues asking to join the official event.
+
+---
+
+## 📄 License
+
+See the repository for license details. The source is published so it can never be lost again — build and host **your own** copy freely.
