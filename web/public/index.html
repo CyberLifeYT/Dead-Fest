@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" data-theme="default">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070709">
+<meta name="color-scheme" content="dark">
+<title>Dead-Fest</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="stylesheet" href="/css/app.css">
+<script src="/js/boot.js"></script>
+<script src="/vendor/firebase-app-compat.js"></script>
+<script src="/vendor/firebase-auth-compat.js"></script>
+<script src="/vendor/firebase-firestore-compat.js"></script>
+<script type="module" src="/js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#view" id="skip">Skip to content</a>
+<div id="ambient" aria-hidden="true"></div>
+<div id="root"><div class="login"><div class="box"><div class="skel" style="height:220px"></div></div></div></div>
+<div id="toasts" aria-live="polite"></div>
+<noscript><p style="padding:20px">Dead-Fest needs JavaScript turned on.</p></noscript>
+</body>
+</html>

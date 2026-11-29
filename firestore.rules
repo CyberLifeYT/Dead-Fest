@@ -5,8 +5,13 @@ service cloud.firestore {
 
     // ==================================================================== helpers
 
+    /**
+     * Signed in, and not banned. A banned account (a `bans/{uid}` document, written by an admin)
+     * is treated as signed out everywhere: the Android app, the website and the desktop app.
+     */
     function signedIn() {
-      return request.auth != null;
+      return request.auth != null &&
+        !exists(/databases/$(database)/documents/bans/$(request.auth.uid));
     }
 
     /**
@@ -184,6 +189,23 @@ service cloud.firestore {
 
         allow update: if isSelf(uid) && onlyChanged(['read']);
       }
+    }
+
+    // ==================================================================== bans
+
+    /**
+     * Banned accounts, one document per uid. Admins manage them; the banned person may read only
+     * their own, so the website can tell them why. An admin can't ban themselves (that would lock
+     * the last admin out).
+     */
+    match /bans/{banned} {
+      allow get: if request.auth != null && request.auth.uid == banned;
+      allow read: if isAdmin();
+      allow create, update: if isAdmin() && banned != request.auth.uid &&
+        request.resource.data.keys().hasOnly(['uid', 'name', 'email', 'reason', 'byUid', 'byName', 'at']) &&
+        request.resource.data.uid == banned &&
+        request.resource.data.reason is string && request.resource.data.reason.size() <= 300;
+      allow delete: if isAdmin();
     }
 
     // ==================================================================== handle registry

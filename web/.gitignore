@@ -1,0 +1,9 @@
+# Live data, exports and backups: survivors' accounts, emails and images. Never commit.
+data/
+*.db
+*.db-wal
+*.db-shm
+# Netlify build output and local Netlify state
+dist/
+.netlify/
+node_modules/

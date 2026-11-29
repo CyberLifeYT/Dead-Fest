@@ -1,0 +1,20 @@
+{
+  "name": "deadfest-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dead-Fest web version: the site, hosted on Netlify or served from a phone in Termux.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "build": "node tools/build-netlify.mjs",
+    "test": "node --test --test-concurrency=1 \"test/*.test.js\"",
+    "test:emulator": "cd .. && npx --prefix tools/rules-tests firebase emulators:exec --only firestore,auth --config firebase.json --project dead-fest-b4fc2 \"node --test --test-concurrency=1 web/test/firebase.emulator.mjs\"",
+    "backup": "node tools/export-firestore.mjs"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.12"
+  }
+}

@@ -1,0 +1,5 @@
+#!/data/data/com.termux/files/usr/bin/sh
+# Termux:Boot runs this after the phone starts: keep the CPU awake for the server, then start
+# Termux's services (Dead-Fest is one of them, and restarts by itself if it ever stops).
+termux-wake-lock
+. "$PREFIX/etc/profile.d/start-services.sh"
